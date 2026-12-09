@@ -1,0 +1,277 @@
+[
+  {
+    "slug": "corporate-data-architecture",
+    "title": "Corporate data architecture",
+    "pt": "Arquitetura de dados corporativa",
+    "name": "corporate-data-architecture.png",
+    "area": "Data engineering",
+    "areaPt": "Engenharia de dados",
+    "en": "Integrated operational sources through orchestrated pipelines, centralized SQL storage and analytical workspaces. The architecture connects collection, transformation and delivery, with documentation of the data flow and its business context.",
+    "br": "Integração de fontes operacionais por pipelines orquestrados, armazenamento SQL centralizado e workspaces analíticos. A arquitetura conecta coleta, transformação e entrega, com documentação dos fluxos e do contexto de negócio.",
+    "tags": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "Azure"
+    ],
+    "caption": "User-provided architecture overview",
+    "asset": "assets/portfolio/corporate-data-architecture.png"
+  },
+  {
+    "slug": "cecilia-ecosystem",
+    "title": "Business application ecosystem",
+    "pt": "Ecossistema de aplicações corporativas",
+    "name": "cecilia-business-modules.png",
+    "area": "Applications & APIs",
+    "areaPt": "Aplicações e APIs",
+    "en": "An internal ecosystem connecting financial, technology, commercial and asset workflows. Shared access to systems, a documented data API and service tools supports integration and standardized information exchange.",
+    "br": "Ecossistema interno que conecta rotinas financeiras, tecnológicas, comerciais e patrimoniais. O acesso integrado a sistemas, a uma API de dados documentada e às ferramentas de atendimento apoia a troca padronizada de informações.",
+    "tags": [
+      "FastAPI",
+      "OpenAPI",
+      "Integrations"
+    ],
+    "caption": "User-provided application home screen",
+    "asset": "assets/portfolio/cecilia-business-modules.png"
+  },
+  {
+    "slug": "whatsapp-monitoring",
+    "title": "WhatsApp data & monitoring",
+    "pt": "Dados e monitoramento de WhatsApp",
+    "name": "whatsapp-service-monitoring.jpg",
+    "area": "Automation & BI",
+    "areaPt": "Automação e BI",
+    "en": "Integrated WhatsApp service workflows with structured data capture, cloud storage and analytical monitoring. The dashboard brings together contact volume, service evaluation, AI interaction and response-time views for operational follow-up.",
+    "br": "Integração de fluxos de atendimento via WhatsApp com captura estruturada de dados, armazenamento em nuvem e monitoramento analítico. O dashboard reúne volume de contatos, avaliação, interação com IA e tempo de resposta para acompanhamento operacional.",
+    "tags": [
+      "BotConversa",
+      "Zapier",
+      "Azure SQL",
+      "Power BI"
+    ],
+    "caption": "User-provided monitoring dashboard · values masked in the source image",
+    "asset": "assets/portfolio/whatsapp-service-monitoring.jpg"
+  },
+  {
+    "slug": "financial-kpis",
+    "title": "Financial & operational KPIs",
+    "pt": "Indicadores financeiros e operacionais",
+    "name": "financial-delinquency-dashboard.png",
+    "area": "Business intelligence",
+    "areaPt": "Business Intelligence",
+    "en": "A financial analytics environment for following receivables, delinquency and operational performance. Data pipelines, transformation rules and SQL storage support consistent reporting across business dimensions.",
+    "br": "Ambiente analítico financeiro para acompanhar recebíveis, inadimplência e desempenho operacional. Pipelines, regras de transformação e armazenamento SQL apoiam relatórios consistentes em diferentes dimensões do negócio.",
+    "tags": [
+      "Power BI",
+      "DAX",
+      "SQL",
+      "Azure"
+    ],
+    "caption": "User-provided financial dashboard",
+    "asset": "assets/portfolio/financial-delinquency-dashboard.png"
+  },
+  {
+    "slug": "sales-analytics",
+    "title": "Sales analytics",
+    "pt": "Análise de vendas",
+    "name": "sales-performance-dashboard.png",
+    "area": "Business intelligence",
+    "areaPt": "Business Intelligence",
+    "en": "Management reporting for sales performance, product categories, branches and profitability. The project explores revenue trends and target comparisons, bringing commercial metrics into an accessible analytical view.",
+    "br": "Relatório gerencial de desempenho de vendas, categorias de produtos, filiais e rentabilidade. O projeto explora tendências de faturamento e comparação com metas em uma visão analítica voltada à gestão comercial.",
+    "tags": [
+      "Power BI",
+      "DAX",
+      "Analytics"
+    ],
+    "caption": "User-provided sales dashboard",
+    "asset": "assets/portfolio/sales-performance-dashboard.png"
+  },
+  {
+    "slug": "collections-kanban",
+    "title": "Collections workflow & Kanban",
+    "pt": "Fluxo de cobranças e Kanban",
+    "name": "collections-kanban-demo.png",
+    "area": "Automation",
+    "areaPt": "Automação",
+    "en": "Connected WhatsApp service and collections routines to a CRM workflow that records interactions, returns and statuses. Kanban and consolidated data support operational follow-up and analytical reporting.",
+    "br": "Integração do atendimento e das cobranças via WhatsApp a um fluxo de CRM que registra interações, retornos e status. O Kanban e os dados consolidados apoiam o acompanhamento operacional e a análise.",
+    "tags": [
+      "Zapier",
+      "n8n",
+      "CRM",
+      "APIs"
+    ],
+    "caption": "User-provided demo screen · fictitious records",
+    "asset": "assets/portfolio/collections-kanban-demo.png"
+  },
+  {
+    "slug": "access-control-integration",
+    "title": "Intranet & access-control integration",
+    "pt": "Integração de Intranet e controle de acesso",
+    "name": "intranet-hikconnect-integration.png",
+    "area": "Systems integration",
+    "areaPt": "Integração de sistemas",
+    "en": "Integrated shopping-center employee workflows with Hikvision/HikConnect access-control systems, synchronizing updates made in the Intranet with the connected environment. The focus is consistent operational records across systems.",
+    "br": "Integração das rotinas de funcionários do shopping com sistemas de controle de acesso Hikvision/HikConnect, sincronizando atualizações da Intranet com o ambiente conectado. O foco é manter a consistência dos registros entre os sistemas.",
+    "tags": [
+      "Intranet",
+      "HikConnect",
+      "Integration"
+    ],
+    "caption": "User-provided integration demonstration",
+    "asset": "assets/portfolio/intranet-hikconnect-integration.png"
+  },
+  {
+    "slug": "dbt-documentation",
+    "title": "Data catalog & dbt documentation",
+    "pt": "Catálogo de dados e documentação dbt",
+    "name": "dbt-data-catalog.png",
+    "area": "Analytics engineering",
+    "areaPt": "Analytics Engineering",
+    "en": "A navigable documentation layer for data sources, tables, columns and business descriptions. The catalog makes technical definitions easier to inspect and supports shared understanding of the analytical environment.",
+    "br": "Camada navegável de documentação de fontes, tabelas, colunas e descrições de negócio. O catálogo facilita a consulta a definições técnicas e o entendimento compartilhado do ambiente analítico.",
+    "tags": [
+      "dbt",
+      "SQL",
+      "Data modeling"
+    ],
+    "caption": "User-provided dbt documentation screen",
+    "asset": "assets/portfolio/dbt-data-catalog.png"
+  },
+  {
+    "slug": "patrol-dashboard",
+    "title": "Patrol monitoring dashboard",
+    "pt": "Dashboard de monitoramento de rondas",
+    "name": "patrol-monitoring-demo.png",
+    "area": "Operational applications",
+    "areaPt": "Aplicações operacionais",
+    "en": "An operational view combining field records, locations, timestamps, geographic coordinates and an overview map. The interface groups the information needed to review patrol activity in one place.",
+    "br": "Visão operacional que reúne registros de campo, locais, horários, coordenadas geográficas e um mapa de acompanhamento. A interface organiza as informações necessárias à consulta das atividades de ronda.",
+    "tags": [
+      "Operational dashboards",
+      "Geographic data"
+    ],
+    "caption": "User-provided demonstration screen",
+    "asset": "assets/portfolio/patrol-monitoring-demo.png"
+  },
+  {
+    "slug": "nfc-feedback",
+    "title": "NFC & QR feedback touchpoints",
+    "pt": "Pontos de feedback com NFC e QR",
+    "name": "nfc-qr-feedback-touchpoint.jpg",
+    "area": "Digital touchpoints",
+    "areaPt": "Pontos de contato digitais",
+    "en": "Physical feedback touchpoints combining NFC and QR access to a digital evaluation flow. The supplied implementation image shows how a simple on-site prompt connects visitors to a feedback channel.",
+    "br": "Pontos físicos de feedback que combinam NFC e QR para acesso a um fluxo digital de avaliação. A imagem de implementação mostra como uma chamada no local conecta visitantes a um canal de feedback.",
+    "tags": [
+      "NFC",
+      "QR",
+      "Customer feedback"
+    ],
+    "caption": "User-provided implementation photo",
+    "asset": "assets/portfolio/nfc-qr-feedback-touchpoint.jpg"
+  },
+  {
+    "slug": "livestock-weaning",
+    "title": "Livestock & weaning analytics",
+    "pt": "Análise de pecuária e desmama",
+    "name": "livestock-weaning-dashboard.jpg",
+    "area": "Business intelligence",
+    "areaPt": "Business Intelligence",
+    "en": "Agribusiness reporting focused on herd and weaning indicators. The visual organizes production information into a management dashboard for following the operation.",
+    "br": "Relatório do agronegócio voltado a indicadores do rebanho e da desmama. A visualização organiza informações de produção em um dashboard de acompanhamento gerencial.",
+    "tags": [
+      "Power BI",
+      "Agribusiness",
+      "Analytics"
+    ],
+    "caption": "User-provided agribusiness dashboard",
+    "asset": "assets/portfolio/livestock-weaning-dashboard.jpg"
+  },
+  {
+    "slug": "website-porto-da-barra",
+    "title": "Porto da Barra Búzios",
+    "pt": "Porto da Barra Búzios",
+    "name": "website-porto-da-barra.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Porto da Barra Búzios, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Porto da Barra Búzios, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-porto-da-barra.png"
+  },
+  {
+    "slug": "website-caucaia-malls",
+    "title": "Caucaia Malls",
+    "pt": "Caucaia Malls",
+    "name": "website-caucaia-malls.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Caucaia Malls, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Caucaia Malls, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-caucaia-malls.png"
+  },
+  {
+    "slug": "website-vila-gourmet",
+    "title": "Vila Gourmet",
+    "pt": "Vila Gourmet",
+    "name": "website-vila-gourmet.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Vila Gourmet, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Vila Gourmet, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-vila-gourmet.png"
+  },
+  {
+    "slug": "website-flavia-beauty",
+    "title": "Flavia Beauty",
+    "pt": "Flavia Beauty",
+    "name": "website-flavia-beauty.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Flavia Beauty, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Flavia Beauty, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-flavia-beauty.png"
+  },
+  {
+    "slug": "website-baseco",
+    "title": "Baseco",
+    "pt": "Baseco",
+    "name": "website-baseco.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Baseco, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Baseco, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-baseco.png"
+  }
+]

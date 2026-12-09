@@ -83,7 +83,9 @@ Review new project classifications and the project catalogue before committing r
 
 - [CV · English](CV_Vitoria_Pecanha_2026_EN.pdf)
 - [CV · Português](CV_Vitoria_Pecanha_2026_PT-BR.pdf)
-- [Technical portfolio](Portfolio%20Vitória%20Peçanha%202026.pdf)
+- [Portfolio · Português](Portfolio%20Vitória%20Peçanha%202026.pdf)
+- [Portfolio · English](Portfolio_Vitoria_Pecanha_2026_EN.pdf)
+- [Editable document sources and PDF build](documents/README.md)
 
 ## Certification
 
