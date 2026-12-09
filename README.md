@@ -83,10 +83,12 @@ Review new project classifications and the project catalogue before committing r
 
 - [CV · English](CV_Vitoria_Pecanha_2026_EN.pdf)
 - [CV · Português](CV_Vitoria_Pecanha_2026_PT-BR.pdf)
-- [Portfolio · Português](Portfolio%20Vitória%20Peçanha%202026.pdf)
+- [Portfolio · Português](Portfolio%20Vitória%20Peçanha%202026_PT-BR.pdf)
 - [Portfolio · English](Portfolio_Vitoria_Pecanha_2026_EN.pdf)
+- [Website portfolio · Português](Portfolio_Websites_Vitoria_Pecanha_2026_PT-BR.pdf)
+- [Website portfolio · English](Portfolio_Websites_Vitoria_Pecanha_2026_EN.pdf)
 - [Editable document sources and PDF build](documents/README.md)
 
 ## Certification
 
-[<img src="Intro2IoT.png" alt="Cisco Introduction to IoT certification" width="80" height="80" />](https://www.credly.com/badges/4e4f1094-886b-4794-8f49-ff99ab678d0f/public_url)
+[<img src="assets/Intro2IoT.png" alt="Cisco Introduction to IoT certification" width="80" height="80" />](https://www.credly.com/badges/4e4f1094-886b-4794-8f49-ff99ab678d0f/public_url)

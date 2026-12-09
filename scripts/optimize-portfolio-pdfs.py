@@ -2,7 +2,7 @@
 from pathlib import Path
 import pymupdf
 root = Path(__file__).resolve().parents[1]
-for name in ["Portfolio Vitória Peçanha 2026.pdf", "Portfolio_Vitoria_Pecanha_2026_EN.pdf"]:
+for name in ["Portfolio Vitória Peçanha 2026_PT-BR.pdf", "Portfolio_Vitoria_Pecanha_2026_EN.pdf", "Portfolio_Websites_Vitoria_Pecanha_2026_PT-BR.pdf", "Portfolio_Websites_Vitoria_Pecanha_2026_EN.pdf"]:
     target = root / name
     temporary = target.with_suffix(".optimized.pdf")
     with pymupdf.open(target) as document:

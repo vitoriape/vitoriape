@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "website-porto-da-barra",
+    "title": "Porto da Barra Búzios",
+    "pt": "Porto da Barra Búzios",
+    "name": "website-porto-da-barra.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Porto da Barra Búzios, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Porto da Barra Búzios, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-porto-da-barra.png"
+  },
+  {
+    "slug": "website-caucaia-malls",
+    "title": "Caucaia Malls",
+    "pt": "Caucaia Malls",
+    "name": "website-caucaia-malls.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Caucaia Malls, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Caucaia Malls, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-caucaia-malls.png"
+  },
+  {
+    "slug": "website-vila-gourmet",
+    "title": "Vila Gourmet",
+    "pt": "Vila Gourmet",
+    "name": "website-vila-gourmet.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Vila Gourmet, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Vila Gourmet, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-vila-gourmet.png"
+  },
+  {
+    "slug": "website-flavia-beauty",
+    "title": "Flavia Beauty",
+    "pt": "Flavia Beauty",
+    "name": "website-flavia-beauty.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Flavia Beauty, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Flavia Beauty, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-flavia-beauty.png"
+  },
+  {
+    "slug": "website-baseco",
+    "title": "Baseco",
+    "pt": "Baseco",
+    "name": "website-baseco.png",
+    "area": "Web interfaces",
+    "areaPt": "Interfaces web",
+    "en": "Website interface for Baseco, organizing brand presentation, content and navigation in a digital presence. The supplied view shows the visual identity and information hierarchy of the project.",
+    "br": "Interface web para Baseco, organizando apresentação da marca, conteúdo e navegação em uma presença digital. A visualização apresenta a identidade e a hierarquia de informação do projeto.",
+    "tags": [
+      "Web interfaces",
+      "Content",
+      "Navigation"
+    ],
+    "caption": "User-provided website image",
+    "asset": "assets/portfolio/website-baseco.png"
+  }
+]
