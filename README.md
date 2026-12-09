@@ -1,142 +1,59 @@
-<div align="center">
+# Vitória Peçanha <img src="assets/project-icon.svg" height="48" align="right" alt="VP symbol" />
 
-# VITÓRIA PEÇANHA
+Data platforms, APIs, automation and business applications. I build tools that connect systems and turn operational data into useful workflows.
 
-<img src="https://img.shields.io/badge/Data%20Platforms-0D1117?style=for-the-badge&logo=databricks&logoColor=58A6FF" alt="Data Platforms" />
-<img src="https://img.shields.io/badge/APIs%20%26%20Automation-0D1117?style=for-the-badge&logo=fastapi&logoColor=58A6FF" alt="APIs and Automation" />
-<img src="https://img.shields.io/badge/BI%20%26%20Analytics-0D1117?style=for-the-badge&logo=powerbi&logoColor=F2C811" alt="BI and Analytics" />
-<img src="https://img.shields.io/badge/AI%20Workflows-0D1117?style=for-the-badge&logo=openai&logoColor=58A6FF" alt="AI Workflows" />
+[![GitHub](https://img.shields.io/badge/GitHub-vitoriape-24292f?logo=github)](https://github.com/vitoriape) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vitória%20Peçanha-0a66c2)](https://www.linkedin.com/in/vitoria-pecanha/) [![Email](https://img.shields.io/badge/contact-email-475569)](mailto:vitoriapecanha.log@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitoria-pecanha/)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vitoriapecanha.log@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vitoriape)
-[![CV EN](https://img.shields.io/badge/CV-EN-334155?style=flat-square&logo=googledocs&logoColor=white)](docs/CV_Vitoria_Pecanha_2026_EN.pdf)
-[![CV PT--BR](https://img.shields.io/badge/CV-PT--BR-475569?style=flat-square&logo=googledocs&logoColor=white)](docs/CV_Vitoria_Pecanha_2026_PT-BR.pdf)
-[![Tech Portfolio](https://img.shields.io/badge/Portfolio-Tech%20Projects-155E75?style=flat-square&logo=readthedocs&logoColor=white)](docs/Portfolio_Vitoria_Pecanha_2026.pdf)
+<details>
+<summary><strong>☰ Index</strong></summary>
 
-`from raw data to business impact`
+- [Focus](#focus)
+- [Projects](#projects)
+- [Technical stack](#technical-stack)
+- [Documents](#documents)
+- [Certification](#certification)
 
-</div>
+</details>
 
----
+## Focus
 
-<div align="center">
-
-[![Tech Stack](https://img.shields.io/badge/Tech%20Stack-0D1117?style=for-the-badge&logo=stackshare&logoColor=58A6FF)](#stack)
-[![Projects](https://img.shields.io/badge/Projects-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)](#projects)
-[![Metrics](https://img.shields.io/badge/Metrics-0D1117?style=for-the-badge&logo=chartdotjs&logoColor=58A6FF)](#metrics)
-[![Certification](https://img.shields.io/badge/Certification-0D1117?style=for-the-badge&logo=credly&logoColor=F59E0B)](#certification)
-
-</div>
-
-```mermaid
-flowchart LR
-    A[Sources<br/>ERP · CRM · APIs] --> B[Data Engineering<br/>Python · SQL · Airflow]
-    B --> C[Delivery Layer<br/>BI · Apps · AI]
-```
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Focus-Data%20Architecture-0D1117?style=flat-square&logo=databricks&logoColor=58A6FF" alt="Data Architecture" />
-<img src="https://img.shields.io/badge/Focus-System%20Integration-0D1117?style=flat-square&logo=openapiinitiative&logoColor=6BA539" alt="System Integration" />
-<img src="https://img.shields.io/badge/Focus-Workflow%20Automation-0D1117?style=flat-square&logo=n8n&logoColor=EA4B71" alt="Workflow Automation" />
-<img src="https://img.shields.io/badge/Focus-Decision%20Intelligence-0D1117?style=flat-square&logo=powerbi&logoColor=F2C811" alt="Decision Intelligence" />
-
-</div>
-
-<a id="stack"></a>
-
-## Stack
-
-<table>
-<tr>
-<td valign="top"><strong>DATA</strong></td>
-<td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-334155?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-</td>
-</tr>
-<tr>
-<td valign="top"><strong>ORCHESTRATION</strong></td>
-<td>
-<img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-</td>
-</tr>
-<tr>
-<td valign="top"><strong>ANALYTICS</strong></td>
-<td>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/DAX-1D4ED8?style=flat-square&logo=powerbi&logoColor=white" alt="DAX" />
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-<img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio" />
-</td>
-</tr>
-<tr>
-<td valign="top"><strong>AUTOMATION</strong></td>
-<td>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white" alt="Zapier" />
-<img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Apps Script" />
-<img src="https://img.shields.io/badge/AI%20Agents-111827?style=flat-square&logo=openai&logoColor=white" alt="AI Agents" />
-</td>
-</tr>
-</table>
-
-<a id="projects"></a>
+<img src="assets/workflow.svg" width="900" alt="ERP, CRM and APIs flow through data engineering and applications into operational insights." />
 
 ## Projects
 
-<table>
-<tr>
-<th align="left">Public Repositories</th>
-<th align="left">Core Signals</th>
-</tr>
-<tr>
-<td><a href="https://github.com/vitoriape/etl-superlogica-mxm"><strong>etl-superlogica-mxm</strong></a></td>
-<td><code>Airflow</code> <code>Python</code> <code>ERP</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/vitoriape/pbi-docmentor"><strong>pbi-docmentor</strong></a></td>
-<td><code>Power BI</code> <code>Documentation</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/vitoriape/powerbi-api"><strong>powerbi-api</strong></a></td>
-<td><code>API</code> <code>BI</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/vitoriape/agro-sis"><strong>agro-sis</strong></a></td>
-<td><code>ERP</code> <code>SQL</code> <code>UX</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/vitoriape/kml-generator"><strong>kml-generator</strong></a></td>
-<td><code>Geospatial</code> <code>Automation</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/vitoriape/tech-cheatsheet"><strong>tech-cheatsheet</strong></a></td>
-<td><code>Knowledge Base</code></td>
-</tr>
-</table>
+Public repositories listed from GitHub on December 9, 2026. Forks are identified explicitly.
 
-<a id="metrics"></a>
+| Project | Purpose | Technology |
+| --- | --- | --- |
+| [agro-sis](https://github.com/vitoriape/agro-sis) | Local livestock ERP: herd management, handling, reproduction and sales. | JavaScript |
+| [enet-installer](https://github.com/vitoriape/enet-installer) | Windows prerequisite installer and diagnostics for E.net. | C# |
+| [etl-superlogica-mxm](https://github.com/vitoriape/etl-superlogica-mxm) | Airflow ETL integrating Superlógica receivables with MXM. | Python |
+| [gasolve](https://github.com/vitoriape/gasolve) | Fuel choice assistant comparing gasoline and ethanol. | HTML |
+| [habitica-colaborative-glossary](https://github.com/vitoriape/habitica-colaborative-glossary) | Collaborative glossary for Habitica terminology. | VBA |
+| [kml-generator](https://github.com/vitoriape/kml-generator) | Tools for generating geographic KML files. | VBA |
+| [lostlibrary-toolkit](https://github.com/vitoriape/lostlibrary-toolkit) | Eight independent packages for validation, imports, access and automation. | JavaScript |
+| [pbi-docmentor](https://github.com/vitoriape/pbi-docmentor) | Power BI documentation tooling · fork of the upstream project. | Python |
+| [pbi-templates](https://github.com/vitoriape/pbi-templates) | Power BI templates and practical reporting references. | JavaScript |
+| [personal-api](https://github.com/vitoriape/personal-api) | CPF/CNPJ and Unicode name validation, with interactive dark documentation. | Python, FastAPI |
+| [tech-cheatsheet](https://github.com/vitoriape/tech-cheatsheet) | Practical references for APIs, data, BI, deployment and Windows. | Java |
+| [tinnos-debloat](https://github.com/vitoriape/tinnos-debloat) | Windows 11 configuration, app installation and system cleanup. | PowerShell |
+| [web-jukebox](https://github.com/vitoriape/web-jukebox) | Browser-local music playback with Tomb Raider scenery. | JavaScript, HTML, CSS |
 
-<div align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=vitoriape&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</div>
+## Technical stack
 
-<a id="certification"></a>
+| Area | Tools |
+| --- | --- |
+| Data and integration | Python, SQL, Airflow, REST APIs |
+| Applications | JavaScript, Node.js, FastAPI |
+| Analytics | Power BI, DAX, Excel |
+| Delivery and automation | Git, GitHub Actions, Docker, PowerShell |
+
+## Documents
+
+- [CV · English](CV_Vitoria_Pecanha_2026_EN.pdf)
+- [CV · Português](CV_Vitoria_Pecanha_2026_PT-BR.pdf)
+- [Technical portfolio](Portfolio%20Vitória%20Peçanha%202026.pdf)
 
 ## Certification
 
-<a href="https://www.credly.com/badges/4e4f1094-886b-4794-8f49-ff99ab678d0f/public_url">
-  <img alt="IoT Cisco Badge" src="Intro2IoT.png" width="80" height="80"/>
-</a>
-
----
+[<img src="Intro2IoT.png" alt="Cisco Introduction to IoT certification" width="80" height="80" />](https://www.credly.com/badges/4e4f1094-886b-4794-8f49-ff99ab678d0f/public_url)
