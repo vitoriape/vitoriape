@@ -121,7 +121,8 @@
     "image": "assets/portfolio/habitica-glossary-workbook.png",
     "imageCaption": "Actual workbook cells rendered read-only; macros were not executed.",
     "summaryEn": "Excel/VBA glossary workflow with UTF-8 CSV export.",
-    "summaryPt": "Glossário em Excel/VBA com exportação de dados em CSV UTF-8."
+    "summaryPt": "Glossário em Excel/VBA com exportação de dados em CSV UTF-8.",
+    "includeInCareerDocuments": false
   },
   {
     "slug": "kml-generator",
@@ -322,6 +323,7 @@
     "image": "assets/portfolio/web-jukebox-player.png",
     "imageCaption": "Actual browser application · Tomb Raider scenery credited",
     "summaryEn": "Responsive local-audio player with credited Tomb Raider scenery.",
-    "summaryPt": "Player responsivo de áudio local com cenários Tomb Raider creditados."
+    "summaryPt": "Player responsivo de áudio local com cenários Tomb Raider creditados.",
+    "includeInCareerDocuments": false
   }
 ]

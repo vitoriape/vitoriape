@@ -26,10 +26,10 @@ The renderer serves this repository temporarily on localhost, prints the four do
 
 - [Public project content](../data/projects.json) includes EN and PT-BR descriptions.
 - [Professional case studies](../data/professional-projects.json) retain the existing portfolio scope and supplied visuals.
-- The portfolio includes all 13 public projects plus 16 professional project views.
+- The CVs and portfolio feature 11 selected public projects. The portfolio also includes 16 professional project views. Projects with `includeInCareerDocuments: false` in the content data are excluded.
 - Images are implementation screenshots, source/workbook/documentation views or supplied project images; they are not fabricated application interfaces.
 - Some supplied screens show demo or masked data. An Airflow demo image illustrates the receivables pipeline, rather than proving a live production run.
-- PBI Docmentor credits its upstream author, Julia Azevedo. Web Jukebox game scenery belongs to the relevant Tomb Raider rights holders; see the [official source gallery](https://www.tombraider.com/news/video-games/top-10-tomb-raider-locales).
-- The portrait was supplied for this portfolio. Photography, game imagery and third-party brand assets are not covered by a software license.
+- PBI Docmentor credits its upstream author, Julia Azevedo.
+- The portrait was supplied for this portfolio. Photography and third-party brand assets are not covered by a software license.
 
 After editing the data files, update the corresponding HTML descriptions before rebuilding. The HTML sources are self-contained apart from repository image files and do not use remote fonts or analytics.
