@@ -7,13 +7,28 @@ Data platforms, APIs, automation and business applications. I build tools that c
 <details>
 <summary><strong>☰ Index</strong></summary>
 
+- [Portfolio at a glance](#portfolio-at-a-glance)
+- [Featured work](#featured-work)
 - [Focus](#focus)
 - [Projects](#projects)
+- [Portfolio charts](#portfolio-charts)
 - [Technical stack](#technical-stack)
+- [Keeping this profile current](#keeping-this-profile-current)
 - [Documents](#documents)
 - [Certification](#certification)
 
 </details>
+
+## Portfolio at a glance
+
+<img src="assets/portfolio-snapshot.svg" width="400" alt="Public portfolio totals, original repositories, forks and primary languages." /> <img src="assets/engineering-focus.svg" width="400" alt="Engineering approach: connect systems, make data dependable and deliver useful workflows." />
+
+## Featured work
+
+| Reusable foundations | Applications and automation |
+| --- | --- |
+| **[LostLibrary Toolkit](https://github.com/vitoriape/lostlibrary-toolkit)**<br>Eight independent packages for documents, imports, data quality, access, financial files, admin UI, Windows profiles and VM tooling.<br><br>`JavaScript` · `TypeScript declarations` · `Node.js` | **[AgroSIS](https://github.com/vitoriape/agro-sis)**<br>A local livestock ERP covering herd management, handling, reproduction, sales and balance reconciliation.<br><br>`Node.js` · `SQLite` · `Business workflows` |
+| **[Personal API](https://github.com/vitoriape/personal-api)**<br>CPF/CNPJ checksums and Unicode name validation, with a published OpenAPI contract and interactive dark documentation.<br><br>`Python` · `FastAPI` · `OpenAPI` | **[Tinnos Debloat](https://github.com/vitoriape/tinnos-debloat)**<br>Windows 11 cleanup, application installation and desktop configuration in a guided interface.<br><br>`PowerShell` · `Windows` · `Automation` |
 
 ## Focus
 
@@ -39,6 +54,12 @@ Public repositories listed from GitHub on December 9, 2026. Forks are identified
 | [tinnos-debloat](https://github.com/vitoriape/tinnos-debloat) | Windows 11 configuration, app installation and system cleanup. | PowerShell |
 | [web-jukebox](https://github.com/vitoriape/web-jukebox) | Browser-local music playback with Tomb Raider scenery. | JavaScript, HTML, CSS |
 
+## Portfolio charts
+
+<img src="assets/project-areas.svg" width="400" alt="Public repositories grouped by project area." /> <img src="assets/primary-languages.svg" width="400" alt="Public repository counts grouped by GitHub primary language." />
+
+Charts count repositories, including the identified fork. Each project has one curated area and one GitHub primary language; these are not skill ratings or language byte percentages. The [source snapshot](data/public-projects.json) records the date and included projects.
+
 ## Technical stack
 
 | Area | Tools |
@@ -47,6 +68,16 @@ Public repositories listed from GitHub on December 9, 2026. Forks are identified
 | Applications | JavaScript, Node.js, FastAPI |
 | Analytics | Power BI, DAX, Excel |
 | Delivery and automation | Git, GitHub Actions, Docker, PowerShell |
+
+## Keeping this profile current
+
+The charts are stored in this repository, so they load without a third-party statistics widget. Refresh their public GitHub data with Node.js 24 or newer:
+
+```sh
+node scripts/refresh-profile.mjs
+```
+
+Review new project classifications and the project catalogue before committing regenerated assets. The source snapshot and charts display their refresh date.
 
 ## Documents
 

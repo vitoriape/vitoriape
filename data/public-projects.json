@@ -1,0 +1,101 @@
+{
+  "updated": "2026-12-09",
+  "source": "https://api.github.com/users/vitoriape/repos",
+  "excludes": [
+    "private repositories",
+    "profile repository"
+  ],
+  "projects": [
+    {
+      "name": "agro-sis",
+      "url": "https://github.com/vitoriape/agro-sis",
+      "primaryLanguage": "JavaScript",
+      "fork": false,
+      "area": "Applications"
+    },
+    {
+      "name": "enet-installer",
+      "url": "https://github.com/vitoriape/enet-installer",
+      "primaryLanguage": "C#",
+      "fork": false,
+      "area": "Windows automation"
+    },
+    {
+      "name": "etl-superlogica-mxm",
+      "url": "https://github.com/vitoriape/etl-superlogica-mxm",
+      "primaryLanguage": "Python",
+      "fork": false,
+      "area": "Data & BI"
+    },
+    {
+      "name": "gasolve",
+      "url": "https://github.com/vitoriape/gasolve",
+      "primaryLanguage": "HTML",
+      "fork": false,
+      "area": "Applications"
+    },
+    {
+      "name": "habitica-colaborative-glossary",
+      "url": "https://github.com/vitoriape/habitica-colaborative-glossary",
+      "primaryLanguage": "VBA",
+      "fork": false,
+      "area": "Community"
+    },
+    {
+      "name": "kml-generator",
+      "url": "https://github.com/vitoriape/kml-generator",
+      "primaryLanguage": "VBA",
+      "fork": false,
+      "area": "Data & BI"
+    },
+    {
+      "name": "lostlibrary-toolkit",
+      "url": "https://github.com/vitoriape/lostlibrary-toolkit",
+      "primaryLanguage": "JavaScript",
+      "fork": false,
+      "area": "Developer tools"
+    },
+    {
+      "name": "pbi-docmentor",
+      "url": "https://github.com/vitoriape/pbi-docmentor",
+      "primaryLanguage": "Python",
+      "fork": true,
+      "area": "Data & BI"
+    },
+    {
+      "name": "pbi-templates",
+      "url": "https://github.com/vitoriape/pbi-templates",
+      "primaryLanguage": "JavaScript",
+      "fork": false,
+      "area": "Data & BI"
+    },
+    {
+      "name": "personal-api",
+      "url": "https://github.com/vitoriape/personal-api",
+      "primaryLanguage": "Python",
+      "fork": false,
+      "area": "APIs"
+    },
+    {
+      "name": "tech-cheatsheet",
+      "url": "https://github.com/vitoriape/tech-cheatsheet",
+      "primaryLanguage": "Java",
+      "fork": false,
+      "area": "Developer tools"
+    },
+    {
+      "name": "tinnos-debloat",
+      "url": "https://github.com/vitoriape/tinnos-debloat",
+      "primaryLanguage": "PowerShell",
+      "fork": false,
+      "area": "Windows automation"
+    },
+    {
+      "name": "web-jukebox",
+      "url": "https://github.com/vitoriape/web-jukebox",
+      "primaryLanguage": "HTML",
+      "fork": false,
+      "area": "Applications"
+    }
+  ]
+}
