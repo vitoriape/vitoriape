@@ -1,0 +1,104 @@
+{
+  "focus": "Data Engineer",
+  "cecilia": {
+    "en": "Cecil-IA Data · Sinal Business",
+    "pt": "Cecil-IA Data · Sinal Business",
+    "summaryEn": "Designed and maintain an end-to-end data ecosystem connecting operational sources, validated relational models, APIs and analytics. The Cecilia webapp, Financeiro, collections Kanban and dashboards consume this shared foundation. The Technology module maintains a dbt data catalog and technical documentation, both exportable as JSON for automation and AI reference; authorized AI clients access data through the API’s separate read-only MCP server.",
+    "summaryPt": "Estruturei e mantenho um ecossistema de dados que conecta fontes operacionais, modelos relacionais validados, APIs e analytics. A webapp Cecilia, o Financeiro, o Kanban de cobranças e os dashboards consomem essa base compartilhada. O módulo Tecnologia mantém catálogo dbt e documentação técnica, ambos exportáveis em JSON como referência para automação e IA; clientes de IA autorizados acessam dados pelo servidor MCP separado, somente de leitura, da API.",
+    "tags": [
+      "Python",
+      "SQL Server / Azure SQL",
+      "Airflow",
+      "FastAPI / OpenAPI",
+      "dbt",
+      "Power BI",
+      "MCP"
+    ],
+    "images": [
+      "cecilia-technology-resources-redacted.png",
+      "cecilia-technology-data-model-redacted.png",
+      "cecilia-technology-loaders-redacted.png",
+      "cecilia-technology-data-catalog-redacted.png",
+      "cecilia-technology-api-mcp-docs-redacted.png",
+      "cecilia-finance-dashboard-redacted.png",
+      "cecilia-finance-kanban-redacted.png"
+    ]
+  },
+  "biCores": [
+    {
+      "en": "Agribusiness",
+      "pt": "Agro",
+      "image": "bi-templates-agro-weaning.png",
+      "reportEn": "Weaning results",
+      "reportPt": "Resultado da desmama",
+      "showcase": true
+    },
+    {
+      "en": "Human Resources",
+      "pt": "Departamento Pessoal",
+      "image": "bi-templates-hr-headcount.png",
+      "reportEn": "Headcount",
+      "reportPt": "Headcount",
+      "showcase": true
+    },
+    {
+      "en": "Construction",
+      "pt": "Obra",
+      "image": "bi-templates-construction-development.png",
+      "reportEn": "Development overview",
+      "reportPt": "Loteamento",
+      "showcase": false
+    },
+    {
+      "en": "Sales",
+      "pt": "Vendas",
+      "image": "bi-templates-sales-retail.png",
+      "reportEn": "Retail analysis",
+      "reportPt": "Análise de varejo",
+      "showcase": true
+    },
+    {
+      "en": "Shopping Centers",
+      "pt": "Shopping Center",
+      "image": "bi-templates-shopping-results.png",
+      "reportEn": "Shopping-center results",
+      "reportPt": "Resultado do shopping",
+      "showcase": false
+    },
+    {
+      "en": "Corporate",
+      "pt": "Corporativo",
+      "image": "bi-templates-corporate-financial-results.png",
+      "reportEn": "Financial results",
+      "reportPt": "Resultado financeiro",
+      "showcase": true
+    }
+  ],
+  "publicGroups": {
+    "related": [
+      "agro-sis"
+    ],
+    "bi": [
+      "pbi-templates",
+      "pbi-docmentor"
+    ],
+    "windows": [
+      "tinnos-debloat",
+      "enet-installer"
+    ],
+    "tools": [
+      "lostlibrary-toolkit",
+      "personal-api",
+      "kml-generator"
+    ],
+    "integrations": [
+      "etl-superlogica-mxm"
+    ]
+  },
+  "excluded": [
+    "habitica-colaborative-glossary",
+    "web-jukebox",
+    "gasolve",
+    "tech-cheatsheet"
+  ]
+}

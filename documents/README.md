@@ -29,10 +29,10 @@ The renderer serves this repository temporarily on localhost, prints the six doc
 
 - [Public project content](../data/projects.json) includes EN and PT-BR descriptions.
 - [Professional case studies](../data/professional-projects.json) retain the existing portfolio scope and supplied visuals.
-- Both CVs feature the six Sinal Business / Cecil-IA workstreams (Data, API, App, AI, Docs and Views) before 11 selected public projects. The main portfolio includes 14 professional project views, beginning with those six workstreams. Five website projects appear only in the separate website portfolio. Projects with `includeInCareerDocuments: false` in the content data are excluded.
+- Both CVs and the eight-page A4 portrait technical portfolios consolidate the Cecil-IA ecosystem into one flagship case, including the Technology module, JSON exports of the catalog and documentation, read-only MCP, Financeiro and Kanban. AgroSIS is a related project; BI Templates covers six business areas, with four intact synthetic-data screenshots and PBI Docmentor. Superlógica–MXM and reusable tools follow, with Windows automation grouped separately. Gasolve and Tech Cheatsheet are excluded from career documents. The separate website portfolios remain unchanged.
 - [Website project content](../data/website-projects.json) is separate from the technical portfolio.
 - Images are implementation screenshots, source/workbook/documentation views or supplied project images; they are not fabricated application interfaces.
-- Some supplied screens show demo or masked data. An Airflow demo image illustrates the receivables pipeline, rather than proving a live production run.
+- Cecilia screenshots use the existing redacted repository captures, cropped to module content with additional opaque masks. The original audit was supplied, not rerun; review before external publication. Two incomplete BI screenshot files are not used. Some supplied screens show demo or masked data. An Airflow demo image illustrates the receivables pipeline, rather than proving a live production run.
 - PBI Docmentor credits its upstream author, Julia Azevedo.
 - The portrait was supplied for this portfolio. Photography and third-party brand assets are not covered by a software license.
 

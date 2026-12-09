@@ -96,7 +96,8 @@
     "image": "assets/portfolio/gasolve-original-preview.png",
     "imageCaption": "Original repository UI preview converted through the browser.",
     "summaryEn": "HTML/JavaScript fuel-price comparison using a fixed ratio rule.",
-    "summaryPt": "Comparação de preços de combustíveis com HTML e JavaScript."
+    "summaryPt": "Comparação de preços de combustíveis com HTML e JavaScript.",
+    "includeInCareerDocuments": false
   },
   {
     "slug": "habitica-colaborative-glossary",
@@ -275,7 +276,8 @@
     "image": "assets/portfolio/tech-cheatsheet-api-guide.png",
     "imageCaption": "Actual API integration guide rendered from the public Markdown source.",
     "summaryEn": "Practical references for APIs, SQL, BI, deployment and automation.",
-    "summaryPt": "Referências práticas de APIs, SQL, BI, deploy e automação."
+    "summaryPt": "Referências práticas de APIs, SQL, BI, deploy e automação.",
+    "includeInCareerDocuments": false
   },
   {
     "slug": "tinnos-debloat",
