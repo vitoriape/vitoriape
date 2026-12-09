@@ -1,38 +1,138 @@
 [
   {
     "slug": "corporate-data-architecture",
-    "title": "Corporate data architecture",
-    "pt": "Arquitetura de dados corporativa",
+    "title": "Cecil-IA Data · Sinal Business",
+    "pt": "Cecil-IA Data · Sinal Business",
     "name": "corporate-data-architecture.png",
     "area": "Data engineering",
     "areaPt": "Engenharia de dados",
-    "en": "Integrated operational sources through orchestrated pipelines, centralized SQL storage and analytical workspaces. The architecture connects collection, transformation and delivery, with documentation of the data flow and its business context.",
-    "br": "Integração de fontes operacionais por pipelines orquestrados, armazenamento SQL centralizado e workspaces analíticos. A arquitetura conecta coleta, transformação e entrega, com documentação dos fluxos e do contexto de negócio.",
+    "en": "Designed and maintained the Sinal Business data-integration layer: API and file extraction, transformation, grain/count/total checks and SQL Server loading. Airflow orchestrates scheduled pipelines, while reviewed monthly imports support controlled financial integrations. The resulting data serves applications, APIs, assistants and BI.",
+    "br": "Desenhei e mantive a camada de integração de dados da Sinal Business: extração de APIs e arquivos, transformação, conferência de granularidade, contagens e totais e carga no SQL Server. O Airflow orquestra pipelines agendados; importações mensais revisadas apoiam integrações financeiras controladas. Os dados atendem aplicações, APIs, assistentes e BI.",
     "tags": [
       "Python",
-      "SQL",
+      "SQL Server",
       "Airflow",
-      "Azure"
+      "ETL"
     ],
     "caption": "User-provided architecture overview",
-    "asset": "assets/portfolio/corporate-data-architecture.png"
+    "asset": "assets/portfolio/corporate-data-architecture.png",
+    "cvEn": "API/file ingestion, validated transformations and SQL Server loads orchestrated with Airflow.",
+    "cvPt": "Ingestão de APIs e arquivos, transformações validadas e cargas SQL Server com Airflow.",
+    "organization": "Sinal Business",
+    "careerFeatured": true,
+    "sourceProject": "cecilia-data"
   },
   {
-    "slug": "cecilia-ecosystem",
-    "title": "Business application ecosystem",
-    "pt": "Ecossistema de aplicações corporativas",
-    "name": "cecilia-business-modules.png",
-    "area": "Applications & APIs",
-    "areaPt": "Aplicações e APIs",
-    "en": "An internal ecosystem connecting financial, technology, commercial and asset workflows. Shared access to systems, a documented data API and service tools supports integration and standardized information exchange.",
-    "br": "Ecossistema interno que conecta rotinas financeiras, tecnológicas, comerciais e patrimoniais. O acesso integrado a sistemas, a uma API de dados documentada e às ferramentas de atendimento apoia a troca padronizada de informações.",
+    "slug": "cecilia-api",
+    "title": "Cecil-IA API · Sinal Business",
+    "pt": "Cecil-IA API · Sinal Business",
+    "area": "APIs & systems integration",
+    "areaPt": "APIs e integração de sistemas",
+    "en": "Developed the authenticated FastAPI integration service for Sinal Business and Caucaia Malls, connecting business services to SQL Server with documented OpenAPI contracts. Added a separate read-only MCP access surface for AI clients, alongside validation and controlled business-system integrations.",
+    "br": "Desenvolvi o serviço de integração autenticado em FastAPI para Sinal Business e Caucaia Malls, conectando serviços de negócio ao SQL Server com contratos OpenAPI documentados. Incluí uma superfície MCP separada e somente de leitura para clientes de IA, além de validações e integrações controladas entre sistemas.",
     "tags": [
       "FastAPI",
       "OpenAPI",
-      "Integrations"
+      "SQL Server",
+      "MCP"
+    ],
+    "asset": "assets/portfolio/cecilia-api-documentation-overview.png",
+    "caption": "Documentation overview based on the maintained service README",
+    "cvEn": "Authenticated FastAPI/OpenAPI business integrations and separate read-only MCP access.",
+    "cvPt": "Integrações autenticadas FastAPI/OpenAPI e acesso MCP separado, somente de leitura.",
+    "organization": "Sinal Business",
+    "careerFeatured": true,
+    "sourceProject": "cecilia-api"
+  },
+  {
+    "slug": "cecilia-ecosystem",
+    "title": "Cecil-IA App · Sinal Business",
+    "pt": "Cecil-IA App · Sinal Business",
+    "name": "cecilia-business-modules.png",
+    "area": "Business applications",
+    "areaPt": "Aplicações de negócio",
+    "en": "Built the internal operations portal with company-scoped workspaces, a collections Kanban, financial dashboards and commercial, technology and property workflows. Implemented Google OAuth and role/module/company permissions, with a Vite frontend, FastAPI backend and Azure SQL data layer.",
+    "br": "Desenvolvi o portal de operações internas com espaços por empresa, Kanban de cobranças, dashboards financeiros e rotinas comerciais, tecnológicas e patrimoniais. Implementei Google OAuth e permissões por perfil, módulo e empresa, com frontend Vite, backend FastAPI e dados no Azure SQL.",
+    "tags": [
+      "JavaScript",
+      "Vite",
+      "FastAPI",
+      "Azure SQL"
     ],
     "caption": "User-provided application home screen",
-    "asset": "assets/portfolio/cecilia-business-modules.png"
+    "asset": "assets/portfolio/cecilia-business-modules.png",
+    "cvEn": "Company-scoped operations portal, financial Kanban, dashboards and role-based access.",
+    "cvPt": "Portal operacional por empresa, Kanban financeiro, dashboards e acesso por perfil.",
+    "organization": "Sinal Business",
+    "careerFeatured": true,
+    "sourceProject": "cecilia-app"
+  },
+  {
+    "slug": "cecilia-ai",
+    "title": "Cecil-IA AI · Sinal Business",
+    "pt": "Cecil-IA AI · Sinal Business",
+    "area": "AI-assisted service workflows",
+    "areaPt": "Fluxos de atendimento com IA",
+    "en": "Structured the behavior, approved knowledge and BotConversa flows of the Sinal Business assistant portfolio. The work covers service routing, financial support, collections and human handoffs through approved integrations. Each assistant has its own documented scope and status; review and project-stage flows are identified separately from production.",
+    "br": "Estruturei comportamentos, conhecimentos aprovados e fluxos BotConversa dos assistentes da Sinal Business para atendimento, suporte financeiro, cobranças e transferência para pessoas. Cada assistente tem escopo e status documentados, distinguindo revisão, projeto e produção.",
+    "tags": [
+      "BotConversa",
+      "Knowledge",
+      "APIs",
+      "Automation"
+    ],
+    "asset": "assets/portfolio/cecilia-ai-assistant-portfolio.png",
+    "caption": "Assistant scope and status overview based on the maintained documentation",
+    "cvEn": "Versioned assistant knowledge and BotConversa flows for service, collections and handoffs.",
+    "cvPt": "Conhecimento versionado e fluxos BotConversa de atendimento, cobranças e transferência.",
+    "organization": "Sinal Business",
+    "careerFeatured": true,
+    "sourceProject": "cecilia-ai"
+  },
+  {
+    "slug": "dbt-documentation",
+    "title": "Cecil-IA Docs · Sinal Business",
+    "pt": "Cecil-IA Docs · Sinal Business",
+    "name": "dbt-data-catalog.png",
+    "area": "Data catalog & governance",
+    "areaPt": "Catálogo e governança de dados",
+    "en": "Organized the data catalog, dbt documentation, lineage, business definitions and AI-readable operational references for the Cecil-IA ecosystem. Integrated the documentation into the protected Technology workspace so administrators can navigate sources, pipelines, applications and shared definitions.",
+    "br": "Organizei o catálogo de dados, a documentação dbt, a linhagem, as definições de negócio e as referências operacionais legíveis por IA do ecossistema Cecil-IA. Integrei a documentação ao espaço protegido de Tecnologia para consulta de fontes, pipelines, aplicações e definições compartilhadas.",
+    "tags": [
+      "dbt",
+      "SQL",
+      "Lineage",
+      "Documentation"
+    ],
+    "caption": "User-provided dbt documentation screen",
+    "asset": "assets/portfolio/dbt-data-catalog.png",
+    "cvEn": "dbt catalog, lineage, business definitions and protected operational documentation.",
+    "cvPt": "Catálogo dbt, linhagem, definições de negócio e documentação operacional protegida.",
+    "organization": "Sinal Business",
+    "careerFeatured": true,
+    "sourceProject": "cecilia-docs"
+  },
+  {
+    "slug": "cecilia-views",
+    "title": "Cecil-IA Views · Sinal Business",
+    "pt": "Cecil-IA Views · Sinal Business",
+    "area": "Business intelligence & delivery",
+    "areaPt": "Business Intelligence e entrega",
+    "en": "Versioned Power BI and Microsoft Fabric workspace content, including report definitions, semantic models and dataflows. The workflow supports review of DAX/model changes and synchronization with the relevant workspaces; source-system extraction remains in the data-engineering layer.",
+    "br": "Versionei conteúdos de workspaces Power BI e Microsoft Fabric, incluindo relatórios, modelos semânticos e dataflows. O fluxo apoia a revisão de alterações em DAX e modelos e a sincronização com os respectivos workspaces; a extração das fontes permanece na camada de engenharia de dados.",
+    "tags": [
+      "Power BI",
+      "Fabric",
+      "DAX",
+      "Git"
+    ],
+    "asset": "assets/portfolio/whatsapp-service-monitoring.jpg",
+    "caption": "Existing Sinal Business reporting example",
+    "cvEn": "Git-versioned Power BI/Fabric reports, semantic models and workspace delivery.",
+    "cvPt": "Relatórios e modelos Power BI/Fabric versionados em Git e entrega nos workspaces.",
+    "organization": "Sinal Business",
+    "careerFeatured": true,
+    "sourceProject": "cecilia-views"
   },
   {
     "slug": "whatsapp-monitoring",
@@ -121,23 +221,6 @@
     ],
     "caption": "User-provided integration demonstration",
     "asset": "assets/portfolio/intranet-hikconnect-integration.png"
-  },
-  {
-    "slug": "dbt-documentation",
-    "title": "Data catalog & dbt documentation",
-    "pt": "Catálogo de dados e documentação dbt",
-    "name": "dbt-data-catalog.png",
-    "area": "Analytics engineering",
-    "areaPt": "Analytics Engineering",
-    "en": "A navigable documentation layer for data sources, tables, columns and business descriptions. The catalog makes technical definitions easier to inspect and supports shared understanding of the analytical environment.",
-    "br": "Camada navegável de documentação de fontes, tabelas, colunas e descrições de negócio. O catálogo facilita a consulta a definições técnicas e o entendimento compartilhado do ambiente analítico.",
-    "tags": [
-      "dbt",
-      "SQL",
-      "Data modeling"
-    ],
-    "caption": "User-provided dbt documentation screen",
-    "asset": "assets/portfolio/dbt-data-catalog.png"
   },
   {
     "slug": "patrol-dashboard",

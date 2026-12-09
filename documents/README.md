@@ -26,7 +26,7 @@ The renderer serves this repository temporarily on localhost, prints the four do
 
 - [Public project content](../data/projects.json) includes EN and PT-BR descriptions.
 - [Professional case studies](../data/professional-projects.json) retain the existing portfolio scope and supplied visuals.
-- The CVs and portfolio feature 11 selected public projects. The portfolio also includes 16 professional project views. Projects with `includeInCareerDocuments: false` in the content data are excluded.
+- Both CVs feature the six Sinal Business / Cecil-IA workstreams (Data, API, App, AI, Docs and Views) before 11 selected public projects. The portfolio includes 19 professional project views, beginning with those six workstreams. Projects with `includeInCareerDocuments: false` in the content data are excluded.
 - Images are implementation screenshots, source/workbook/documentation views or supplied project images; they are not fabricated application interfaces.
 - Some supplied screens show demo or masked data. An Airflow demo image illustrates the receivables pipeline, rather than proving a live production run.
 - PBI Docmentor credits its upstream author, Julia Azevedo.
