@@ -5,7 +5,6 @@ services:
     runtime: static
     buildCommand: node scripts/build-site.mjs
     staticPublishPath: ./dist
-    pullRequestPreviewsEnabled: false
     headers:
       - path: /img/*
         name: Cache-Control
