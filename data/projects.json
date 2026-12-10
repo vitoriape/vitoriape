@@ -228,14 +228,14 @@
     "summaryPt": "Relatórios Power BI e web com bases SQLite de dados sintéticos."
   },
   {
-    "slug": "personal-api",
-    "url": "https://github.com/vitoriape/personal-api",
-    "created": "2026-12-09T18:11:08Z",
+    "slug": "selfcore-api",
+    "url": "https://github.com/vitoriape/selfcore-api",
+    "created": "2026-12-10T14:00:00Z",
     "fork": false,
     "firstCommit": "2026-12-09T15:14:14-03:00|vitoriape|feat: adiciona aplicação pública com documentação e deploy no Render",
     "dateSource": "Earliest available local Git commit.",
-    "name": "Personal API — Document and Name Validation",
-    "title": "Personal API",
+    "name": "Selfcore API — Validation Service",
+    "title": "Selfcore API",
     "category": "API DEVELOPMENT",
     "tagline": "Focused validation endpoints with a clear, interactive contract.",
     "skills": [
@@ -243,14 +243,14 @@
       "Open API"
     ],
     "color": "#80dbc2",
-    "description": "Built a standalone validation API with English endpoints for CPF, numeric and alphanumeric CNPJ, and Unicode name syntax. Implemented bounded request models, normalization, checksum rules, stable validation responses and automated tests using Python and FastAPI.\n\nCreated self-hosted documentation with dark and light themes, endpoint search, live request examples and a generated OpenAPI contract. The project includes Render deployment configuration and performs offline syntax and checksum checks rather than identity or registration verification.",
+    "description": "Built a lightweight FastAPI service for personal-name normalization, Brazilian CPF and numeric/alphanumeric CNPJ check digits and service health. Pydantic models define stable contracts; a custom dark documentation UI with request explorer is served from the same process.\n\nThe repository includes contract tests with synthetic fixtures, a single-source semantic version shared by API metadata, OpenAPI and /health, and a Render Free blueprint.",
     "startMonth": "December 2026",
-    "evidenceDate": "2026-12-09",
-    "descriptionPt": "Desenvolvi uma API independente, com endpoints em inglês para validação de CPF, CNPJ numérico e alfanumérico e sintaxe de nomes Unicode. Implementei modelos de requisição com limites, normalização, cálculo de dígitos verificadores, respostas padronizadas e testes automatizados com Python e FastAPI.\n\nCriei documentação própria com temas claro e escuro, busca, exemplos interativos e contrato OpenAPI gerado. O projeto inclui configuração de deploy no Render e realiza validações locais de sintaxe e dígitos, sem comprovar identidade ou situação cadastral.",
-    "image": "assets/portfolio/personal-api-documentation.png",
-    "imageCaption": "Actual interactive API documentation",
-    "summaryEn": "FastAPI validation endpoints for CPF/CNPJ and Unicode name syntax.",
-    "summaryPt": "Endpoints FastAPI para validar CPF/CNPJ e sintaxe de nomes Unicode."
+    "evidenceDate": "2026-12-10",
+    "descriptionPt": "Desenvolvi um serviço FastAPI leve para normalização de nomes, dígitos verificadores de CPF e CNPJ numérico/alfanumérico e status do serviço. Modelos Pydantic definem contratos estáveis; uma interface de documentação escura com explorador de requisições é servida pelo mesmo processo.\n\nO repositório inclui testes de contrato com dados sintéticos, versão semântica única compartilhada por metadados, OpenAPI e /health, e blueprint Render Free.",
+    "image": "assets/portfolio/selfcore-api-documentation.png",
+    "imageCaption": "Running documentation interface · synthetic request",
+    "summaryEn": "FastAPI service for name and CPF/CNPJ validation with an interactive OpenAPI explorer, deployed on Render.",
+    "summaryPt": "Serviço FastAPI para validação de nomes e CPF/CNPJ, com explorador OpenAPI interativo, publicado no Render."
   },
   {
     "slug": "tech-cheatsheet",

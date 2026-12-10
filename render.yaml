@@ -1,0 +1,15 @@
+# Render Blueprint · static site (free, no sleep). Builds dist/ from site/, data/career.json and pdf/.
+services:
+  - type: web
+    name: vitoriape
+    runtime: static
+    buildCommand: node scripts/build-site.mjs
+    staticPublishPath: ./dist
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /img/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff

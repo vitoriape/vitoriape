@@ -11,7 +11,7 @@ const areas={
  'agro-sis':'Applications','gasolve':'Applications','web-jukebox':'Applications',
  'lostlibrary-toolkit':'Developer tools','tech-cheatsheet':'Developer tools',
  'enet-installer':'Windows automation','tinnos-debloat':'Windows automation',
- 'personal-api':'APIs','habitica-colaborative-glossary':'Community'
+ 'selfcore-api':'APIs','habitica-colaborative-glossary':'Community'
 };
 const rows=repositories.map(r=>({name:r.name,url:r.html_url,primaryLanguage:r.language||'Not classified',fork:r.fork,area:areas[r.name]||'Other'}));
 await mkdir(root+'data',{recursive:true});await mkdir(root+'assets',{recursive:true});

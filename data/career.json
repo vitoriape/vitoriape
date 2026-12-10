@@ -1,0 +1,717 @@
+{
+  "updated": "2026-12-10",
+  "person": {
+    "name": "Vitória Peçanha",
+    "initials": "VP",
+    "role": {
+      "en": "Analytics Data Engineer",
+      "pt": "Analytics Data Engineer"
+    },
+    "subtitle": {
+      "en": "Data pipelines · SQL platforms · Analytics engineering · APIs",
+      "pt": "Pipelines de dados · Plataformas SQL · Analytics engineering · APIs"
+    },
+    "location": {
+      "en": "Rio das Ostras, RJ · Brazil",
+      "pt": "Rio das Ostras, RJ · Brasil"
+    },
+    "phone": "+55 22 99847-0738",
+    "email": "vitoriapecanha.log@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vitoria-pecanha/",
+    "github": "https://github.com/vitoriape",
+    "portrait": "assets/portfolio/vitoria-pecanha-portrait.png",
+    "summary": {
+      "en": "Analytics data engineer building the path from operational sources to trusted analytics: Airflow pipelines, validated SQL models, dbt documentation, FastAPI services and Power BI. Leads the technology and data function at Sinal Business and delivers BI for Caucaia Malls shopping centers.",
+      "pt": "Analytics data engineer que constrói o caminho entre fontes operacionais e analytics confiável: pipelines Airflow, modelos SQL validados, documentação dbt, serviços FastAPI e Power BI. Lidera a área de tecnologia e dados da Sinal Business e entrega BI para os shopping centers da Caucaia Malls."
+    }
+  },
+  "stats": [
+    {
+      "value": "5+",
+      "en": "years with business data",
+      "pt": "anos com dados de negócio"
+    },
+    {
+      "value": "6",
+      "en": "repositories in one data platform",
+      "pt": "repositórios em uma plataforma de dados"
+    },
+    {
+      "value": "3",
+      "en": "industries served",
+      "pt": "setores atendidos"
+    },
+    {
+      "value": "13",
+      "en": "public repositories",
+      "pt": "repositórios públicos"
+    }
+  ],
+  "skills": [
+    {
+      "id": "eng",
+      "en": "Data engineering",
+      "pt": "Engenharia de dados",
+      "items": [
+        "Python",
+        "SQL",
+        "Apache Airflow",
+        "ETL / ELT",
+        "PySpark",
+        "Data modeling"
+      ],
+      "itemsPt": [
+        "Python",
+        "SQL",
+        "Apache Airflow",
+        "ETL / ELT",
+        "PySpark",
+        "Modelagem de dados"
+      ]
+    },
+    {
+      "id": "platform",
+      "en": "Platforms",
+      "pt": "Plataformas",
+      "items": [
+        "Azure SQL",
+        "SQL Server",
+        "Microsoft Fabric",
+        "SQLite",
+        "Docker",
+        "Render"
+      ],
+      "itemsPt": [
+        "Azure SQL",
+        "SQL Server",
+        "Microsoft Fabric",
+        "SQLite",
+        "Docker",
+        "Render"
+      ]
+    },
+    {
+      "id": "analytics",
+      "en": "Analytics engineering",
+      "pt": "Analytics engineering",
+      "items": [
+        "dbt",
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "Semantic models",
+        "Data catalog"
+      ],
+      "itemsPt": [
+        "dbt",
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "Modelos semânticos",
+        "Catálogo de dados"
+      ]
+    },
+    {
+      "id": "services",
+      "en": "Services & integration",
+      "pt": "Serviços e integração",
+      "items": [
+        "FastAPI",
+        "OpenAPI",
+        "REST APIs",
+        "MCP",
+        "Node.js",
+        "Zapier / n8n"
+      ],
+      "itemsPt": [
+        "FastAPI",
+        "OpenAPI",
+        "REST APIs",
+        "MCP",
+        "Node.js",
+        "Zapier / n8n"
+      ]
+    },
+    {
+      "id": "delivery",
+      "en": "Delivery",
+      "pt": "Entrega",
+      "items": [
+        "Git",
+        "GitHub Actions",
+        "Contract tests",
+        "Technical docs",
+        "PowerShell"
+      ],
+      "itemsPt": [
+        "Git",
+        "GitHub Actions",
+        "Testes de contrato",
+        "Documentação técnica",
+        "PowerShell"
+      ]
+    }
+  ],
+  "pipeline": [
+    {
+      "id": "src",
+      "en": "Sources",
+      "pt": "Fontes",
+      "detail": {
+        "en": "ERP · CRM · operations · files",
+        "pt": "ERP · CRM · operação · arquivos"
+      }
+    },
+    {
+      "id": "ingest",
+      "en": "Ingest",
+      "pt": "Ingestão",
+      "detail": {
+        "en": "Airflow · Python",
+        "pt": "Airflow · Python"
+      }
+    },
+    {
+      "id": "model",
+      "en": "Model",
+      "pt": "Modelagem",
+      "detail": {
+        "en": "Azure SQL · validation",
+        "pt": "Azure SQL · validação"
+      }
+    },
+    {
+      "id": "govern",
+      "en": "Document",
+      "pt": "Documentação",
+      "detail": {
+        "en": "dbt · lineage · catalog",
+        "pt": "dbt · linhagem · catálogo"
+      }
+    },
+    {
+      "id": "serve",
+      "en": "Serve",
+      "pt": "Entrega",
+      "detail": {
+        "en": "FastAPI · MCP · Power BI",
+        "pt": "FastAPI · MCP · Power BI"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "company": "Sinal Business",
+      "period": {
+        "en": "2024 – Present",
+        "pt": "2024 – Atual"
+      },
+      "role": {
+        "en": "Head of Technology, Data & Innovation · Data Engineer",
+        "pt": "Head de Tecnologia, Dados e Inovação · Engenheira de Dados"
+      },
+      "points": {
+        "en": [
+          "Designed and run the Cecil-IA data platform: six repositories covering ingestion, documentation, API, application, BI and assistants.",
+          "Build Airflow pipelines in Python and SQL that extract ERP, CRM and operational APIs, validate grain, counts and totals and load Azure SQL.",
+          "Maintain the dbt catalog, lineage and business definitions, exported as JSON for automation and AI reference.",
+          "Ship FastAPI/OpenAPI services with a read-only MCP surface for AI clients, plus the internal portal with financial dashboards and collections Kanban."
+        ],
+        "pt": [
+          "Desenhei e opero a plataforma de dados Cecil-IA: seis repositórios de ingestão, documentação, API, aplicação, BI e assistentes.",
+          "Desenvolvo pipelines Airflow em Python e SQL que extraem APIs de ERP, CRM e operação, validam granularidade, contagens e totais e carregam o Azure SQL.",
+          "Mantenho o catálogo dbt, a linhagem e as definições de negócio, exportados em JSON para automação e IA.",
+          "Entrego serviços FastAPI/OpenAPI com superfície MCP somente leitura para clientes de IA, além do portal interno com dashboards financeiros e Kanban de cobranças."
+        ]
+      }
+    },
+    {
+      "company": "Caucaia Malls",
+      "period": {
+        "en": "2024 – Present",
+        "pt": "2024 – Atual"
+      },
+      "role": {
+        "en": "Analytics Engineer",
+        "pt": "Analytics Engineer"
+      },
+      "points": {
+        "en": [
+          "Deliver Power BI reporting for sales, marketing, foot traffic, parking, costs and shopping-center operations.",
+          "Model and consolidate sources with SQL, Python and DAX into consistent management indicators.",
+          "Integrate the Intranet with Hikvision/HikConnect access control and support cloud environments."
+        ],
+        "pt": [
+          "Entrego relatórios Power BI de vendas, marketing, fluxo de público, estacionamento, custos e operação de shopping centers.",
+          "Modelo e consolido fontes com SQL, Python e DAX em indicadores gerenciais consistentes.",
+          "Integro a Intranet ao controle de acesso Hikvision/HikConnect e apoio ambientes em nuvem."
+        ]
+      }
+    },
+    {
+      "company": "Sinal Business",
+      "period": {
+        "en": "2023 – 2024",
+        "pt": "2023 – 2024"
+      },
+      "role": {
+        "en": "BI & Data Analyst",
+        "pt": "Analista de BI e Dados"
+      },
+      "points": {
+        "en": [
+          "Turned distributed records and spreadsheets into financial and operational dashboards.",
+          "Standardized metrics and management analyses across business areas."
+        ],
+        "pt": [
+          "Transformei registros e planilhas distribuídas em dashboards financeiros e operacionais.",
+          "Padronizei métricas e análises gerenciais entre áreas de negócio."
+        ]
+      }
+    },
+    {
+      "company": "Sinal Business",
+      "period": {
+        "en": "2021 – 2022",
+        "pt": "2021 – 2022"
+      },
+      "role": {
+        "en": "Administrative Assistant · Apprentice",
+        "pt": "Assistente Administrativo · Jovem Aprendiz"
+      },
+      "points": {
+        "en": [
+          "Data organization, administrative routines and operational controls."
+        ],
+        "pt": [
+          "Organização de dados, rotinas administrativas e controles operacionais."
+        ]
+      }
+    }
+  ],
+  "education": [
+    {
+      "en": "Associate Degree in Database Technology",
+      "pt": "Tecnólogo em Banco de Dados",
+      "school": "SENAC University Center",
+      "year": "2023"
+    },
+    {
+      "en": "Technical Diploma in Logistics",
+      "pt": "Técnico em Logística",
+      "school": "ETP Educational Center",
+      "year": "2019"
+    }
+  ],
+  "languages": {
+    "en": "Portuguese (native) · English C1 · Cambridge English",
+    "pt": "Português (nativo) · Inglês C1 · Cambridge English"
+  },
+  "learning": {
+    "en": "AWS data-engineering foundations · Cisco Introduction to IoT",
+    "pt": "Fundamentos de engenharia de dados AWS · Cisco Introduction to IoT"
+  },
+  "platform": {
+    "title": "Cecil-IA Data Platform",
+    "org": "Sinal Business · Caucaia Malls",
+    "summary": {
+      "en": "End-to-end data platform connecting operational sources, validated relational models, documented APIs and analytics. One governed foundation feeds the internal portal, Power BI, collections workflows and AI assistants.",
+      "pt": "Plataforma de dados ponta a ponta que conecta fontes operacionais, modelos relacionais validados, APIs documentadas e analytics. Uma base governada alimenta o portal interno, o Power BI, os fluxos de cobrança e os assistentes de IA."
+    },
+    "layers": [
+      {
+        "id": "sources",
+        "en": "Sources",
+        "pt": "Fontes",
+        "items": [
+          {
+            "en": "ERP & receivables APIs",
+            "pt": "APIs de ERP e recebíveis"
+          },
+          {
+            "en": "CRM & messaging",
+            "pt": "CRM e mensageria"
+          },
+          {
+            "en": "Parking · foot traffic · Wi-Fi",
+            "pt": "Estacionamento · fluxo · Wi-Fi"
+          },
+          {
+            "en": "Spreadsheets & files",
+            "pt": "Planilhas e arquivos"
+          }
+        ]
+      },
+      {
+        "id": "ingest",
+        "en": "Ingestion",
+        "pt": "Ingestão",
+        "repo": "cecilia-data",
+        "items": [
+          {
+            "en": "Airflow DAGs",
+            "pt": "DAGs Airflow"
+          },
+          {
+            "en": "Auth · pagination · retries",
+            "pt": "Auth · paginação · retries"
+          },
+          {
+            "en": "Grain · count · total checks",
+            "pt": "Checagem de grão, contagem e total"
+          },
+          {
+            "en": "Transactional loads",
+            "pt": "Cargas transacionais"
+          }
+        ]
+      },
+      {
+        "id": "store",
+        "en": "Storage & models",
+        "pt": "Armazenamento e modelos",
+        "repo": "cecilia-docs",
+        "items": [
+          {
+            "en": "Azure SQL warehouse",
+            "pt": "Warehouse Azure SQL"
+          },
+          {
+            "en": "Relational model by domain",
+            "pt": "Modelo relacional por domínio"
+          },
+          {
+            "en": "dbt catalog & lineage",
+            "pt": "Catálogo e linhagem dbt"
+          },
+          {
+            "en": "JSON export for AI",
+            "pt": "Exportação JSON para IA"
+          }
+        ]
+      },
+      {
+        "id": "serve",
+        "en": "Serving",
+        "pt": "Entrega",
+        "repo": "cecilia-api",
+        "items": [
+          {
+            "en": "FastAPI · OpenAPI",
+            "pt": "FastAPI · OpenAPI"
+          },
+          {
+            "en": "Bearer-token auth",
+            "pt": "Autenticação por token"
+          },
+          {
+            "en": "Read-only MCP server",
+            "pt": "Servidor MCP somente leitura"
+          },
+          {
+            "en": "Fabric semantic models",
+            "pt": "Modelos semânticos Fabric"
+          }
+        ]
+      },
+      {
+        "id": "consume",
+        "en": "Consumers",
+        "pt": "Consumo",
+        "repo": "cecilia-app",
+        "items": [
+          {
+            "en": "Operations portal",
+            "pt": "Portal operacional"
+          },
+          {
+            "en": "Finance & collections Kanban",
+            "pt": "Financeiro e Kanban de cobranças"
+          },
+          {
+            "en": "Power BI dashboards",
+            "pt": "Dashboards Power BI"
+          },
+          {
+            "en": "AI service assistants",
+            "pt": "Assistentes de atendimento com IA"
+          }
+        ]
+      }
+    ],
+    "repos": [
+      {
+        "name": "cecilia-data",
+        "en": "Airflow ingestion and loads",
+        "pt": "Ingestão e cargas com Airflow"
+      },
+      {
+        "name": "cecilia-docs",
+        "en": "dbt catalog, lineage, governance",
+        "pt": "Catálogo dbt, linhagem, governança"
+      },
+      {
+        "name": "cecilia-api",
+        "en": "FastAPI integrations and MCP",
+        "pt": "Integrações FastAPI e MCP"
+      },
+      {
+        "name": "cecilia-app",
+        "en": "Vite + FastAPI operations portal",
+        "pt": "Portal operacional Vite + FastAPI"
+      },
+      {
+        "name": "cecilia-views",
+        "en": "Power BI / Fabric as code",
+        "pt": "Power BI / Fabric versionado"
+      },
+      {
+        "name": "cecilia-ai",
+        "en": "Assistant knowledge and flows",
+        "pt": "Conhecimento e fluxos dos assistentes"
+      }
+    ],
+    "tags": [
+      "Python",
+      "Airflow",
+      "Azure SQL",
+      "dbt",
+      "FastAPI",
+      "MCP",
+      "Power BI",
+      "Fabric"
+    ],
+    "screens": [
+      {
+        "image": "assets/portfolio/cecilia-tech-loaders.png",
+        "en": "Pipelines · source-to-table lineage",
+        "pt": "Pipelines · linhagem fonte-tabela"
+      },
+      {
+        "image": "assets/portfolio/cecilia-tech-data-model.png",
+        "en": "Relational model by domain",
+        "pt": "Modelo relacional por domínio"
+      },
+      {
+        "image": "assets/portfolio/cecilia-tech-data-catalog.png",
+        "en": "dbt data catalog",
+        "pt": "Catálogo de dados dbt"
+      },
+      {
+        "image": "assets/portfolio/cecilia-tech-resources.png",
+        "en": "Service and data-freshness monitor",
+        "pt": "Monitor de serviços e atualização dos dados"
+      },
+      {
+        "image": "assets/portfolio/cecilia-tech-api-docs.png",
+        "en": "API and MCP documentation",
+        "pt": "Documentação da API e MCP"
+      },
+      {
+        "image": "assets/portfolio/cecilia-finance-dashboard.png",
+        "en": "Finance · delinquency dashboard",
+        "pt": "Financeiro · dashboard de inadimplência"
+      },
+      {
+        "image": "assets/portfolio/cecilia-finance-kanban.png",
+        "en": "Collections Kanban",
+        "pt": "Kanban de cobranças"
+      },
+      {
+        "image": "assets/portfolio/cecilia-home.png",
+        "en": "Operations portal",
+        "pt": "Portal operacional"
+      }
+    ],
+    "note": {
+      "en": "Screens rendered from the application with synthetic data.",
+      "pt": "Telas renderizadas da aplicação com dados sintéticos."
+    }
+  },
+  "projects": [
+    {
+      "slug": "etl-superlogica-mxm",
+      "title": "Superlógica → MXM",
+      "group": "engineering",
+      "url": "https://github.com/vitoriape/etl-superlogica-mxm",
+      "image": "assets/portfolio/airflow-receivables-demo.png",
+      "tags": [
+        "Python",
+        "Airflow",
+        "REST APIs",
+        "ETL"
+      ],
+      "en": "Airflow ETL moving monthly receivables between two ERP APIs: extraction, CSV staging, accounting-group and cost-center mapping, and controlled delivery.",
+      "pt": "ETL Airflow que move recebíveis mensais entre duas APIs de ERP: extração, staging em CSV, mapeamento de grupos contábeis e centros de custo e entrega controlada."
+    },
+    {
+      "slug": "pbi-templates",
+      "title": "BI Templates",
+      "group": "analytics",
+      "url": "https://github.com/vitoriape/pbi-templates",
+      "image": "assets/portfolio/powerbi-retail-analysis.png",
+      "gallery": [
+        "assets/portfolio/bi-templates-agro-weaning.png",
+        "assets/portfolio/bi-templates-hr-headcount.png",
+        "assets/portfolio/bi-templates-corporate-financial-results.png",
+        "assets/portfolio/bi-templates-sales-retail.png"
+      ],
+      "tags": [
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "SQLite"
+      ],
+      "en": "Six business areas — agribusiness, HR, construction, sales, shopping centers, corporate — each as a Power BI project and a web report over one synthetic SQLite model.",
+      "pt": "Seis áreas de negócio — agro, RH, obras, vendas, shopping centers e corporativo — cada uma como projeto Power BI e relatório web sobre um modelo SQLite sintético."
+    },
+    {
+      "slug": "pbi-docmentor",
+      "title": "PBI Docmentor",
+      "group": "analytics",
+      "url": "https://github.com/vitoriape/pbi-docmentor",
+      "image": "assets/portfolio/pbi-docmentor-python-extraction.png",
+      "tags": [
+        "Python",
+        "Power BI",
+        "Metadata"
+      ],
+      "en": "Python extraction of pages, visuals, tables, measures, sources and relationships from Power BI files into a structured README. Fork of Julia Azevedo's project.",
+      "pt": "Extração em Python de páginas, visuais, tabelas, medidas, fontes e relacionamentos de arquivos Power BI para um README estruturado. Fork do projeto de Julia Azevedo."
+    },
+    {
+      "slug": "selfcore-api",
+      "title": "Selfcore API",
+      "group": "engineering",
+      "url": "https://github.com/vitoriape/selfcore-api",
+      "image": "assets/portfolio/selfcore-api-documentation.png",
+      "tags": [
+        "FastAPI",
+        "Pydantic",
+        "OpenAPI",
+        "Render"
+      ],
+      "en": "FastAPI validation service for names and CPF/CNPJ with a custom OpenAPI explorer, contract tests, single-source versioning and a Render Free blueprint.",
+      "pt": "Serviço FastAPI de validação de nomes e CPF/CNPJ com explorador OpenAPI próprio, testes de contrato, versão única e blueprint Render Free."
+    },
+    {
+      "slug": "agro-sis",
+      "title": "AgroSIS",
+      "group": "apps",
+      "url": "https://github.com/vitoriape/agro-sis",
+      "image": "assets/portfolio/agrosis-herd-dashboard.png",
+      "tags": [
+        "Node.js",
+        "SQLite",
+        "Data modeling"
+      ],
+      "en": "Local livestock ERP that turns farm spreadsheets into a relational model: herd, handling, breeding seasons, sales, balance reconciliation and ledger.",
+      "pt": "ERP local de pecuária que transforma planilhas da fazenda em modelo relacional: rebanho, manejos, estações de monta, vendas, conciliação de saldo e financeiro."
+    },
+    {
+      "slug": "lostlibrary-toolkit",
+      "title": "LostLibrary Toolkit",
+      "group": "engineering",
+      "url": "https://github.com/vitoriape/lostlibrary-toolkit",
+      "image": "assets/portfolio/lostlibrary-documents-example-output.png",
+      "tags": [
+        "JavaScript",
+        "TypeScript types",
+        "Data quality"
+      ],
+      "en": "Eight independent packages for document validation, imports, data quality, access policies and financial files, with types and contract tests.",
+      "pt": "Oito pacotes independentes de validação de documentos, importações, qualidade de dados, políticas de acesso e arquivos financeiros, com tipos e testes de contrato."
+    },
+    {
+      "slug": "kml-generator",
+      "title": "KML Generator",
+      "group": "apps",
+      "url": "https://github.com/vitoriape/kml-generator",
+      "image": "assets/portfolio/kml-generator-workbook-template.png",
+      "tags": [
+        "Excel",
+        "VBA",
+        "KML",
+        "Geospatial"
+      ],
+      "en": "Excel/VBA workbook that validates coordinate tables and exports KML layers for Google Earth and GIS tools.",
+      "pt": "Pasta de trabalho Excel/VBA que valida tabelas de coordenadas e exporta camadas KML para Google Earth e ferramentas GIS."
+    },
+    {
+      "slug": "tinnos-debloat",
+      "title": "Tinnos Debloat",
+      "group": "automation",
+      "url": "https://github.com/vitoriape/tinnos-debloat",
+      "image": "assets/portfolio/tinnos-debloat-install-apps.png",
+      "tags": [
+        "PowerShell",
+        "C#",
+        "Windows"
+      ],
+      "en": "Windows 11 provisioning: C# launcher over a PowerShell engine for app selection, local installers, restore points and activity logs. Preview release.",
+      "pt": "Provisionamento Windows 11: launcher C# sobre motor PowerShell para seleção de apps, instaladores locais, pontos de restauração e logs. Versão prévia."
+    },
+    {
+      "slug": "enet-installer",
+      "title": "E.net Installer",
+      "group": "automation",
+      "url": "https://github.com/vitoriape/enet-installer",
+      "image": "assets/portfolio/enet-installer-welcome.png",
+      "tags": [
+        "PowerShell",
+        "C#",
+        "Diagnostics"
+      ],
+      "en": "Bilingual setup wizard: prerequisite detection, vendor-media checks, font registration and ClickOnce launch, with elevated and user steps separated.",
+      "pt": "Assistente bilíngue de instalação: detecção de pré-requisitos, checagem de mídias, registro de fontes e abertura ClickOnce, separando etapas elevadas e de usuário."
+    }
+  ],
+  "groups": {
+    "engineering": {
+      "en": "Data & APIs",
+      "pt": "Dados e APIs"
+    },
+    "analytics": {
+      "en": "Analytics",
+      "pt": "Analytics"
+    },
+    "apps": {
+      "en": "Applications",
+      "pt": "Aplicações"
+    },
+    "automation": {
+      "en": "Automation",
+      "pt": "Automação"
+    }
+  },
+  "documents": [
+    {
+      "file": "pdf/CV_Vitoria_Pecanha_2026_EN.pdf",
+      "en": "CV · English",
+      "pt": "CV · Inglês",
+      "lang": "en",
+      "kind": "cv"
+    },
+    {
+      "file": "pdf/CV_Vitoria_Pecanha_2026_PT-BR.pdf",
+      "en": "CV · Portuguese",
+      "pt": "CV · Português",
+      "lang": "pt",
+      "kind": "cv"
+    },
+    {
+      "file": "pdf/Portfolio_Vitoria_Pecanha_2026_EN.pdf",
+      "en": "Portfolio · English",
+      "pt": "Portfólio · Inglês",
+      "lang": "en",
+      "kind": "portfolio"
+    },
+    {
+      "file": "pdf/Portfolio_Vitoria_Pecanha_2026_PT-BR.pdf",
+      "en": "Portfolio · Portuguese",
+      "pt": "Portfólio · Português",
+      "lang": "pt",
+      "kind": "portfolio"
+    }
+  ]
+}

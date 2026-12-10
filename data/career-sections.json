@@ -88,7 +88,7 @@
     ],
     "tools": [
       "lostlibrary-toolkit",
-      "personal-api",
+      "selfcore-api",
       "kml-generator"
     ],
     "integrations": [

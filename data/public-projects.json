@@ -70,8 +70,8 @@
       "area": "Data & BI"
     },
     {
-      "name": "personal-api",
-      "url": "https://github.com/vitoriape/personal-api",
+      "name": "selfcore-api",
+      "url": "https://github.com/vitoriape/selfcore-api",
       "primaryLanguage": "Python",
       "fork": false,
       "area": "APIs"

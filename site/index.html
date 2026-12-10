@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitória Peçanha · Analytics Data Engineer</title>
+<meta name="description" content="Analytics data engineer: Airflow pipelines, Azure SQL models, dbt documentation, FastAPI services and Power BI.">
+<meta name="theme-color" content="#070d13">
+<meta property="og:title" content="Vitória Peçanha · Analytics Data Engineer">
+<meta property="og:description" content="Data pipelines, SQL platforms, analytics engineering and APIs.">
+<meta property="og:image" content="img/cecilia-tech-loaders.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="data.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<div class="bg" aria-hidden="true"><div class="bg-grid"></div><div class="bg-orb o1"></div><div class="bg-orb o2"></div></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Home"><span class="mono">VP</span><span class="brand-name">Vitória Peçanha</span></a>
+  <nav class="links" aria-label="Sections">
+    <a href="#platform" data-i18n="nav.platform">Platform</a>
+    <a href="#projects" data-i18n="nav.projects">Projects</a>
+    <a href="#experience" data-i18n="nav.experience">Experience</a>
+    <a href="#stack" data-i18n="nav.stack">Stack</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <div class="lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="pt">PT</button></div>
+    <a class="btn btn-sm" id="nav-cv" href="#" download data-i18n="cta.cv">Download CV</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow reveal"><span class="pulse"></span><span id="hero-role"></span></p>
+      <h1 class="reveal" id="hero-name">Vitória<br>Peçanha</h1>
+      <p class="hero-sub reveal" id="hero-sub"></p>
+      <p class="hero-summary reveal" id="hero-summary"></p>
+      <div class="hero-cta reveal">
+        <a class="btn" href="#platform" data-i18n="cta.work">See the work</a>
+        <a class="btn btn-ghost" id="hero-cv" href="#" download data-i18n="cta.cv">Download CV</a>
+      </div>
+      <dl class="stats reveal" id="stats"></dl>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <svg id="flow" viewBox="0 0 520 520"></svg>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <section class="section" id="approach">
+    <div class="head reveal"><p class="eyebrow" data-i18n="approach.eyebrow">Approach</p><h2 data-i18n="approach.title">From source to decision</h2></div>
+    <ol class="steps" id="steps"></ol>
+  </section>
+
+  <section class="section" id="platform">
+    <div class="head reveal"><p class="eyebrow" data-i18n="platform.eyebrow">Flagship platform</p><h2 id="platform-title"></h2><p class="lead" id="platform-summary"></p></div>
+    <div class="arch reveal" id="arch"></div>
+    <div class="repos" id="repos"></div>
+    <div class="screens reveal">
+      <div class="screen-tabs" id="screen-tabs" role="tablist"></div>
+      <div class="window"><div class="window-bar"><i></i><i></i><i></i><span id="screen-caption"></span></div><div class="window-body" id="screen-body"></div></div>
+      <p class="note" id="platform-note"></p>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="head reveal"><p class="eyebrow" data-i18n="projects.eyebrow">Projects</p><h2 data-i18n="projects.title">Pipelines, analytics and tooling</h2></div>
+    <div class="filters reveal" id="filters" role="tablist"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="head reveal"><p class="eyebrow" data-i18n="experience.eyebrow">Experience</p><h2 data-i18n="experience.title">Where the work happens</h2></div>
+    <div class="exp">
+      <ol class="timeline" id="timeline"></ol>
+      <aside class="profile reveal">
+        <img id="portrait" alt="Vitória Peçanha" loading="lazy">
+        <div class="profile-body">
+          <h3 data-i18n="experience.education">Education</h3><ul id="education"></ul>
+          <h3 data-i18n="experience.languages">Languages</h3><p id="languages"></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="stack">
+    <div class="head reveal"><p class="eyebrow" data-i18n="stack.eyebrow">Stack</p><h2 data-i18n="stack.title">Tools by layer</h2></div>
+    <div class="skills" id="skills"></div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="contact reveal">
+      <div>
+        <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+        <h2 data-i18n="contact.title">Let's talk data</h2>
+        <div class="contact-links" id="contact-links"></div>
+      </div>
+      <div class="docs" id="docs"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><span>© 2026 Vitória Peçanha</span></footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
